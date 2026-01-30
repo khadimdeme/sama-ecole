@@ -36,7 +36,7 @@ class Ecole extends Model
             Utilisateur::class,
             'utilisateurs_ecoles',
             'ecole_id',
-            'utilisateur_id'
+            'user_id'
         );
     }
 }
